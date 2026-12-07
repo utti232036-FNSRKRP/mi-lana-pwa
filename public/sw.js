@@ -1,4 +1,4 @@
-const VERSION = "mi-lana-v1";
+const VERSION = "mi-lana-v2";
 const CACHE = `${VERSION}-app`;
 
 const PRECACHE = [

@@ -1,21 +1,24 @@
 :root {
-  --fondo: #fbf7f2;
+  --fondo: #f4f7fa;
   --tarjeta: #ffffff;
-  --cafe: #4a3428;
-  --cafe-suave: #7a5c49;
-  --caramelo: #b07a4f;
-  --crema: #f3e9dd;
-  --borde: #e8dccf;
-  --texto: #2e2219;
-  --texto-suave: #6f5d50;
+  --principal: #1e4e79;
+  --principal-suave: #3c5a76;
+  --acento: #2563a8;
+  --acento-hover: #1d5191;
+  --suave: #e8eff6;
+  --suave-hover: #dbe6f1;
+  --borde: #d5e0ea;
+  --texto: #1b2733;
+  --texto-suave: #52606d;
   --esmeralda: #13865a;
   --esmeralda-fondo: #e3f4ec;
-  --ambar: #b7791f;
+  --ambar: #a86f1a;
+  --ambar-texto: #8a5a0c;
   --ambar-fondo: #fdf1dc;
   --rojo: #b83a32;
   --rojo-fondo: #fbe6e4;
   --radio: 14px;
-  --sombra: 0 1px 2px rgba(74, 52, 40, 0.06), 0 4px 16px rgba(74, 52, 40, 0.06);
+  --sombra: 0 1px 2px rgba(30, 78, 121, 0.06), 0 4px 16px rgba(30, 78, 121, 0.07);
 }
 
 * {
@@ -39,7 +42,7 @@ body {
 h1,
 h2 {
   margin: 0;
-  color: var(--cafe);
+  color: var(--principal);
 }
 
 h2 {
@@ -54,8 +57,8 @@ select {
 }
 
 .encabezado {
-  background: var(--cafe);
-  color: var(--crema);
+  background: var(--principal);
+  color: var(--suave);
   padding: 0.9rem 1rem;
   display: flex;
   flex-wrap: wrap;
@@ -170,7 +173,7 @@ select {
 }
 
 .cifra {
-  background: var(--crema);
+  background: var(--suave);
   border-radius: 12px;
   padding: 0.7rem 0.8rem;
   display: flex;
@@ -180,7 +183,7 @@ select {
 
 .cifra-principal {
   grid-column: 1 / -1;
-  background: var(--cafe);
+  background: var(--principal);
   color: #fff;
 }
 
@@ -191,7 +194,7 @@ select {
 }
 
 .cifra-principal .etiqueta {
-  color: var(--crema);
+  color: var(--suave);
 }
 
 .cifra strong {
@@ -238,7 +241,7 @@ select {
 .barra {
   height: 14px;
   border-radius: 999px;
-  background: var(--crema);
+  background: var(--suave);
   overflow: hidden;
 }
 
@@ -271,7 +274,7 @@ select {
 }
 
 .texto-aviso {
-  color: var(--ambar);
+  color: var(--ambar-texto);
 }
 
 .texto-excedido {
@@ -310,7 +313,7 @@ select {
   gap: 0.3rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--cafe-suave);
+  color: var(--principal-suave);
 }
 
 .campo-crece {
@@ -331,7 +334,7 @@ select {
 .campo input:focus,
 .campo select:focus,
 button:focus-visible {
-  outline: 2px solid var(--caramelo);
+  outline: 2px solid var(--acento);
   outline-offset: 1px;
 }
 
@@ -351,14 +354,14 @@ button:focus-visible {
   border-radius: 10px;
   padding: 0.65rem 1.1rem;
   min-height: 44px;
-  background: var(--caramelo);
+  background: var(--acento);
   color: #fff;
   font-weight: 600;
   cursor: pointer;
 }
 
 .boton:hover {
-  background: #9a6942;
+  background: var(--acento-hover);
 }
 
 .boton:disabled {
@@ -367,12 +370,12 @@ button:focus-visible {
 }
 
 .boton-claro {
-  background: var(--crema);
-  color: var(--cafe);
+  background: var(--suave);
+  color: var(--principal);
 }
 
 .boton-claro:hover {
-  background: #eadbc9;
+  background: var(--suave-hover);
 }
 
 .encabezado .boton-claro {
@@ -408,8 +411,8 @@ button:focus-visible {
 
 .chip {
   border: 1px solid var(--borde);
-  background: var(--crema);
-  color: var(--cafe);
+  background: var(--suave);
+  color: var(--principal);
   border-radius: 999px;
   padding: 0.45rem 0.85rem;
   min-height: 38px;
@@ -419,13 +422,13 @@ button:focus-visible {
 }
 
 .chip:hover {
-  background: #eadbc9;
+  background: var(--suave-hover);
 }
 
 .selector-tipo {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: var(--crema);
+  background: var(--suave);
   border-radius: 12px;
   padding: 4px;
 }
@@ -436,15 +439,15 @@ button:focus-visible {
   border-radius: 9px;
   padding: 0.55rem;
   font-weight: 600;
-  color: var(--cafe-suave);
+  color: var(--principal-suave);
   cursor: pointer;
   min-height: 40px;
 }
 
 .opcion-activa {
   background: #fff;
-  color: var(--cafe);
-  box-shadow: 0 1px 3px rgba(74, 52, 40, 0.15);
+  color: var(--principal);
+  box-shadow: 0 1px 3px rgba(30, 78, 121, 0.15);
 }
 
 .lista {
@@ -495,7 +498,7 @@ button:focus-visible {
   border: none;
   background: none;
   padding: 0.2rem 0;
-  color: var(--caramelo);
+  color: var(--acento);
   font-weight: 600;
   font-size: 0.85rem;
   cursor: pointer;
@@ -524,7 +527,7 @@ button:focus-visible {
   text-align: center;
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--cafe-suave);
+  color: var(--principal-suave);
 }
 
 .toasts {
@@ -549,7 +552,7 @@ button:focus-visible {
   border-radius: 12px;
   font-size: 0.9rem;
   font-weight: 600;
-  box-shadow: 0 6px 20px rgba(46, 34, 25, 0.18);
+  box-shadow: 0 6px 20px rgba(27, 39, 51, 0.18);
   border-left: 5px solid;
   animation: entrar 0.2s ease-out;
 }
@@ -562,7 +565,7 @@ button:focus-visible {
 
 .toast-aviso {
   background: var(--ambar-fondo);
-  color: #7a4f0f;
+  color: var(--ambar-texto);
   border-color: var(--ambar);
 }
 
@@ -574,8 +577,8 @@ button:focus-visible {
 
 .toast-info {
   background: #fff;
-  color: var(--cafe);
-  border-color: var(--caramelo);
+  color: var(--principal);
+  border-color: var(--acento);
 }
 
 .toast-cerrar {
